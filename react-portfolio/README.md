@@ -41,5 +41,5 @@ Do this again on the live site if FormSubmit asks you to activate that address t
 
 ## Put it online
 
-Upload everything inside `dist/` to your host. It already includes the `CNAME`
-file for rohith.avlokai.com.
+Push to `main` on GitHub. The site is built and published to
+rohith.avlokai.com by itself, usually within a minute or two.
