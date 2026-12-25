@@ -26,6 +26,9 @@ Then:
 
 Images are in `public/images`.
 
+Certificates are grouped by issuer in `certificateGroups` in `src/data.js`. They
+appear on their own page, `certificates.html`.
+
 ## Turn on the contact form (once)
 
 Messages are forwarded to your Gmail by [FormSubmit](https://formsubmit.co).

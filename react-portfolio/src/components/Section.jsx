@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 
 // A page section whose white top line draws across when it scrolls into view.
-export default function Section({ id, title, children }) {
+export default function Section({ id, title, className = "", children }) {
   const ref = useRef(null);
   const [seen, setSeen] = useState(false);
 
@@ -20,7 +20,7 @@ export default function Section({ id, title, children }) {
   }, []);
 
   return (
-    <section id={id} ref={ref} className={`section ${id} ${seen ? "seen" : ""}`} aria-labelledby={`${id}-title`}>
+    <section id={id} ref={ref} className={`section ${id} ${className} ${seen ? "seen" : ""}`} aria-labelledby={`${id}-title`}>
       <h2 id={`${id}-title`}>{title}</h2>
       {children}
     </section>
